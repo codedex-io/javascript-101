@@ -1,19 +1,12 @@
 // Let & Const 📦
 // Codédex
 
-const firstName = "Jane";
-const favoriteColor = "Purple 💜";
+const firstName = "Cameron";
+const lastName = "Howe";
+let currentLocation = "San Francisco";
+let bio = "Writing code and burning bridges in SF.";
 
-let currentLocation = "New York 🗽";
-let mood = "Chill";
-
-console.log("My Profile: ");
 console.log(firstName);
-console.log(favoriteColor);
+console.log(lastName);
 console.log(currentLocation);
-console.log(mood);
-
-currentLocation = "Chicago 🌬️";
-mood = "Thrilled";
-console.log(currentLocation);
-console.log(mood);
+console.log(bio);
